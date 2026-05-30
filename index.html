@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+    <link rel="stylesheet" href="style.css">
+<body>
+
+    <header>
+        <h1>My First HTML Portfolio</h1>
+        <p>Learning HTML like a future developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Prottasha. I am learning web development and this is one of my first HTML projects.</p>
+        <div class="image-container">
+        <img src="picture.png" alt="My photo" height="200"">
+    </div>
+       
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <article>
+            <ul>
+                <li>HTML Basics</li>
+                <li>CSS Basics</li>
+                <li>JavaScript (coming soon)</li>
+            </ul>
+        </article>
+    </section>
+
+    <section id="schedule">
+        <h2>Study Schedule</h2>
+        <table border="1">
+        <tr>
+            <th>Day</th>
+            <th> Topic</th>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Class</td>
+        </tr>
+        <tr> 
+            <td>Saturday</td>
+            <td>Class</td>
+        </tr>
+        <tr>
+            <td>Sunday</td>
+            <td>Homework</td>
+        </tr>
+        <tr> 
+            <td>Rest of the week</td>
+            <td>Practice</td>
+        </tr>
+
+        
+    
+    </table>
+
+    </section>
+
+    <section>
+        <h2>Learning Video</h2>
+        <iframe width="400" height="250"
+            src="https://www.youtube.com/embed/qz0aGYrrlhU"
+            title="HTML Tutorial">
+        </iframe>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label>Name:</label><br>
+            <input type="text" placeholder="Enter your name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email"><br><br>
+
+            <button>Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 | Built by Prottasha</p>
+    </footer>
+
+</body>
+</html>
